@@ -27,12 +27,12 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid #d9d7d0;font-size:.
 <p>After the owner signs in with Google and gives permission, Mission Control reads:</p>
 <ul>
 <li>the list of the owner's calendars and their names</li>
-<li>for the calendars the owner selects, events in the next seven days: title, location, start and end times, and whether each event is confirmed and counts as busy</li>
+<li>for the calendars the owner selects, events in the next four months: title, location, start and end times, and whether each event is confirmed and counts as busy</li>
 </ul>
 <p>Locations are discarded and never saved. Mission Control doesn't request event descriptions or guest lists. Access is read-only, so it can't change Google Calendar.</p>
 
 <h2>How it uses that data</h2>
-<p>Only to run the owner's own planner: protecting booked time, showing events in the dashboard, and planning study time before exams.</p>
+<p>Only to run the owner's own planner: protecting booked time, showing events in the dashboard, planning study time before exams, and answering the owner's messages to the planner's assistant.</p>
 
 <h2>Where it is kept</h2>
 <ul>
@@ -45,7 +45,7 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid #d9d7d0;font-size:.
 <p>Calendar data is never sold, used for advertising or shared with other people. Two kinds of service providers are involved:</p>
 <ul>
 <li><strong>Hosting and sync.</strong> A cloud hosting company runs the private server, and Obsidian Sync carries the encrypted notes.</li>
-<li><strong>OpenAI.</strong> Mission Control uses OpenAI's API to help order tasks and answer the owner's questions. It may send details worked out from the calendar, such as how many minutes are free in a day, or a study task and the number of days until its exam. It doesn't send event titles, locations or the calendar itself. If the owner types calendar details into a chat message, that message is sent.</li>
+<li><strong>OpenAI.</strong> Mission Control uses OpenAI's API to help order tasks and to run the assistant the owner chats with. When the owner sends the assistant a message, the titles, dates and times of events in the next four months can be sent with it, so the assistant can plan around them and prepare for exams early. At other times it may send details worked out from the calendar, such as how many minutes are free in a day, or a study task and the number of days until its exam. Locations, guest lists, event descriptions and calendar names are never sent.</li>
 </ul>
 <p>Mission Control doesn't use Google user data to develop, improve or train general AI or machine learning models.</p>
 
