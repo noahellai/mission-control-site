@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="A personal planning tool that reads Google Calendar to plan around existing commitments.">
-<title>Mission Control</title>
+<meta name="description" content="A personal planning tool that reads Google Calendar to plan around existing commitments, and can email its owner a summary.">
+<title>Skyline</title>
 <style>
 body{margin:0;background:#faf9f6;color:#23242a;font:17px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif}
 main{max-width:640px;margin:0 auto;padding:56px 22px 72px}
@@ -19,20 +19,23 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid #d9d7d0;font-size:.
 </head>
 <body>
 <main>
-<h1>Mission Control</h1>
-<p>Mission Control is a personal planning dashboard. It was built by one person for their own use, and it isn't offered to the public. There is nothing to sign up for or download.</p>
+<h1>Skyline</h1>
+<p>Skyline is a personal planning dashboard. It was built by one person for their own use, and it isn't offered to the public. There is nothing to sign up for or download. It was called Mission Control before.</p>
 
 <h2>What it does</h2>
 <p>It brings a day's schedule, tasks and study goals into one place, and suggests times for work that fit around existing commitments.</p>
 
 <h2>How it uses Google Calendar</h2>
-<p>With the owner's permission, Mission Control reads the calendars the owner selects. It uses them to:</p>
+<p>With the owner's permission, Skyline reads the calendars the owner selects. It uses them to:</p>
 <ul>
 <li>keep time that is already booked free of other work</li>
 <li>show upcoming events in the dashboard</li>
 <li>notice exam dates so study time can be planned</li>
 </ul>
-<p>Access is read-only. Mission Control can't add, change or delete anything in Google Calendar.</p>
+<p>Access is read-only. Skyline can't add, change or delete anything in Google Calendar.</p>
+
+<h2>How it uses Gmail</h2>
+<p>If the owner switches it on, Skyline emails a summary of the coming week from a mailbox made only for that, to a second mailbox of the owner's. Dot, the owner's own assistant in ChatGPT, reads it there to send reminders. It's optional and can be switched off at any time. Skyline has permission to send from the first mailbox and nothing else. It can't read, change or delete email. The <a href="privacy.html">privacy policy</a> lists what the summary holds.</p>
 
 <footer><a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:noahellaimusic@gmail.com">noahellaimusic@gmail.com</a></footer>
 </main>
